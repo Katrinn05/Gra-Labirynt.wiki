@@ -1,7 +1,7 @@
 == Welcome to the Noname wiki! ==
 ''' Strona przeznaczona do przechowywania dokumentacji pracy zespołu ''Noname''. ''' 
 
-==== Anna Moroń ====
+=== Anna Moroń ===
 Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7 Pull request Anna], jest to pull request od '''przypisany do issue''': [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/3 issue 3]
 ===== Komentarze dodane przeze mnie do ''pull requests innych osób'': =====
 *
@@ -10,3 +10,13 @@ Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyc
 ===== Stworzone przez mnie gists =====
 # Sekretne - z '''dwoma''' plikami: [https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07 gists sekretny Anna]
 # Publiczne - z jednym plikiem: [https://gist.github.com/annamist/f55fe55301b768f534a1803672d860e7 gists publiczny Anna]
+
+
+=== Zuzanna Pawłowska ===
+Stworzony przeze mnie: [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/10 '''pull request'''], który jest '''przypisany do''': [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/4 '''issue #4''']
+
+===== Komentarze dodane przeze mnie: =====
+* [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397933191 Komentarz do pull requests]
+* [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397976962 Komentarz do pull requests]
+
+===== Stworzone przez mnie gists: =====
