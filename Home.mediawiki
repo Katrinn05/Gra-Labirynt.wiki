@@ -7,9 +7,35 @@ Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyc
 *
 * 
 
+===== Stworzone przez mnie gists =====
+# Sekretne - z '''dwoma''' plikami: [https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07 gists sekretny Anna]
+# Publiczne - z jednym plikiem: [https://gist.github.com/annamist/f55fe55301b768f534a1803672d860e7 gists publiczny Anna]
+
+
 === Zuzanna Pawłowska ===
 Stworzony przeze mnie: [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/10 '''pull request'''], który jest '''przypisany do''': [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/4 '''issue #4''']
 
 ===== Komentarze dodane przeze mnie: =====
 * [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397933191 Komentarz do pull requests]
 * [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397976962 Komentarz do pull requests]
+
+===== Stworzone przez mnie gists: =====
+
+
+=== Joanna Wojnowska ===
+
+----
+
+===== Pull request =====
+[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11 '''Pull request'''] zainicjowany przeze mnie '''przypisany do''' [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/1 '''issue #1''']
+----
+
+===== Komentarze =====
+'''Komentarze które dodałam do ''pull requesta'' innej osoby:'''
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7#discussion_r1398004025 '''''Komentarz nr1'''''] dodany przeze mnie do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7#discussion_r1398007359 '''''Komentarz nr2'''''] dodany przeze mnie do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7#pullrequestreview-1738119668 '''''Komentarz'''''] dodany przy robieniu code review i zaakceptowaniu pull requesta 
+
+===== Issue =====
+[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/6 ''Issue''] stworzony przeze mnie
+----
