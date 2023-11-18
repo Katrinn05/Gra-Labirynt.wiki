@@ -13,14 +13,15 @@ Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyc
 
 
 === Zuzanna Pawłowska ===
-Stworzony przeze mnie: [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/10 '''pull request'''], który jest '''przypisany do''': [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/4 '''issue #4''']
+===== Pull requests: =====
+* Stworzony przeze mnie: [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/10 '''pull request'''], który jest '''przypisany do''': [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/4 '''issue #4''']
 
 ===== Komentarze dodane przeze mnie: =====
 * [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397933191 Komentarz do pull requests]
 * [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8#discussion_r1397976962 Komentarz do pull requests]
 
-===== Stworzone przez mnie gists: =====
-
+===== Issues: =====
+* [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/4 issue #4]
 
 === Joanna Wojnowska ===
 
