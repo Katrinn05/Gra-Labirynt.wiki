@@ -60,3 +60,20 @@ Stworzony przeze mnie [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/
 ===== Issue =====
 [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/2 '''''Issue #2'''''] stworzony przeze mnie.
 ----
+
+=== Maciej Jamroży ===
+
+----
+
+===== Pull request =====
+Mój [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/13 '''pull request'''], przypisany do [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/5 ].
+----
+
+===== Komentarze =====
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/13#issue-2001065604 '''''Komentarz nr 1'''''] do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/13#issuecomment-1817997534 '''''Komentarz nr 2'''''] do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/10#pullrequestreview-1738720379 '''''Komentarz nr 3'''''] do pull requesta 
+
+===== Issue =====
+[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/5 ]
+----
