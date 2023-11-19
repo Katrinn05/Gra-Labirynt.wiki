@@ -34,6 +34,10 @@ Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyc
 *[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7#discussion_r1398007359 '''''Komentarz nr2'''''] dodany przeze mnie do pull requesta
 *[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/7#pullrequestreview-1738119668 '''''Komentarz'''''] dodany przy robieniu code review i zaakceptowaniu pull requesta 
 
+'''Moje komentarze w konwersacji w moim ''pull request'' podczas code review:'''
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11#discussion_r1398504370 '''''Komentarz nr1'''''] odpowiedź do mojego pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11#discussion_r1398505463 '''''Komentarz nr2'''''] odpowiedź do mojego pull requesta
+
 ===== Issue =====
 [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/6 ''Issue''] stworzony przeze mnie
 ----
