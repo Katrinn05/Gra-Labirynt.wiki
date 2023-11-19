@@ -1,7 +1,7 @@
 ==Projekt Labirynt ==
 W ramach pracy grupowej tworzymy grę polegająca na przechodzeniu labiryntu, grę piszemy w języku '''Python'''
 Oto przykładowy fragment kodu, będący ''deklaracją listy dwuwymiarowej ilustrującej labirynt'':
-<pre>
+```python
 board = [[0]*14]*15
 board[0]=[1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1] 
 board[1]=[1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1]
@@ -19,9 +19,9 @@ board[12]=[1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 0, 1]
 board[13]=[1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1]
 board[14]=[1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1]
 print(board)
-</pre> 
+```
 
-```C 
+```c
 #include <stdio.h>
 
 int main(){
