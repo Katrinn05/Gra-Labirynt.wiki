@@ -43,3 +43,20 @@ Stworzony przeze mnie pull request: [https://github.com/AGH-Narzedzia-Informatyc
 ===== Issue =====
 [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/6 ''Issue''] stworzony przeze mnie
 ----
+
+=== Katsiaryna Naumovich ===
+
+----
+
+===== Pull request =====
+Stworzony przeze mnie [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/8 '''pull request'''], ktry jest przypisany do [https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/2 '''issue #2'''].
+----
+
+===== Komentarze =====
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11#discussion_r1398503571 '''''Komentarz nr 1'''''] do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11#discussion_r1398505126 '''''Komentarz nr 2'''''] do pull requesta
+*[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/pull/11#pullrequestreview-1738738464 '''''Komentarz nr 3'''''] do zaakceptowania pull requesta 
+
+===== Issue =====
+[https://github.com/AGH-Narzedzia-Informatyczne-2023-2024/Noname/issues/2 '''''Issue #2'''''] stworzony przeze mnie.
+----
