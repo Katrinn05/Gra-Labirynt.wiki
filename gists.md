@@ -1,8 +1,8 @@
-== Strona na gists stworzone przez naszą grupę ==
-=== Anna Moroń ===
-===== Stworzone przez mnie gists =====
-# Sekretne - z '''dwoma''' plikami: [https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07 gists sekretny Anna]
-# Publiczne - z jednym plikiem: [https://gist.github.com/annamist/f55fe55301b768f534a1803672d860e7 gists publiczny Anna]
+# Strona na gists stworzone przez naszą grupę
+## Anna Moroń
+### Stworzone przez mnie gists
++ Sekretne - z **dwoma** plikami: [gists sekretny Anna](https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07)
++ Publiczne - z jednym plikiem: [gists publiczny Anna](https://gist.github.com/annamist/f55fe55301b768f534a1803672d860e7)[ gists publiczny Anna]
 
 === Zuzanna Pawłowska ===
 ===== Stworzone przeze mnie gists =====
