@@ -3,6 +3,8 @@
 ### Stworzone przez mnie gists
 + Sekretne - z **dwoma** plikami: [gists sekretny Anna](https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07)
 + Publiczne - z jednym plikiem: [gists publiczny Anna](https://gist.github.com/annamist/f55fe55301b768f534a1803672d860e7)[ gists publiczny Anna]
+### Dodany przeze mnie komentarz 
+[komentarz pod gist](https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f?permalink_comment_id=4766956#gistcomment-4766956)
 
 === Zuzanna Pawłowska ===
 ===== Stworzone przeze mnie gists =====
