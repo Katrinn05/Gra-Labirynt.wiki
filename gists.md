@@ -19,3 +19,10 @@
 + Sekretny [**gist**](https://gist.github.com/Katrinn05/6ecd6c6b56ef2a10dadff09b4242236b) z jednym plikiem
 ### Komentarz do gist innej osoby
 [**Komentarz pod gist**](https://gist.github.com/Hohela/497065c9b94255aad69dde26ddbaafcf?permalink_comment_id=4773095#gistcomment-4773095)
+
+## Joanna Wojnowska
+### Stworzone przeze mnie gists
+- Gist Sekretny z jednym plikiem: [gist](https://gist.github.com/Irvinnee/df9144663006569ef92665b18e22363d)
+- Gist Publiczny z dwoma plikami: [gist](https://gist.github.com/Irvinnee/3cd5298bb8c7656dad2a8cefd8631bc5)
+### Komentarz do gist innej osoby
+[Komentarz](https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f?permalink_comment_id=4773336#gistcomment-4773336)
