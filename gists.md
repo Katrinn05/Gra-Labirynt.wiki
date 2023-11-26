@@ -6,12 +6,12 @@
 ### Dodany przeze mnie komentarz 
 [komentarz pod gist](https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f?permalink_comment_id=4766956#gistcomment-4766956)
 
-=== Zuzanna Pawłowska ===
-===== Stworzone przeze mnie gists =====
-# Pierwszy publiczny: [https://gist.github.com/Hohela/497065c9b94255aad69dde26ddbaafcf gist].
-# Drugi sekretny [https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f gist] z dwoma plikami.
-===== Komentarz do gist innej osoby =====
-[https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07?permalink_comment_id=4764548#gistcomment-4764548 Komentarz]
+## Zuzanna Pawłowska 
+### Stworzone przeze mnie gists 
+- Pierwszy publiczny: [gist](https://gist.github.com/Hohela/497065c9b94255aad69dde26ddbaafcf).
+- Drugi sekretny [gist](https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f) z dwoma plikami.
+### Komentarz do gist innej osoby
+[Komentarz](https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07?permalink_comment_id=4764548#gistcomment-4764548)
 
 ## Katsiaryna Naumovich
 ### Stworzone przeze mnie gists
