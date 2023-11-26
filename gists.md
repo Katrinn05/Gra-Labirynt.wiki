@@ -15,7 +15,7 @@
 
 ## Katsiaryna Naumovich
 ### Stworzone przeze mnie gists
-+ Publiczny [gist](https://gist.github.com/Katrinn05/9231143baa5c4525bac04720cc044827) z **dwoma** plikami
-+ Sekretny [gist](https://gist.github.com/Katrinn05/6ecd6c6b56ef2a10dadff09b4242236b)
++ Publiczny [**gist**](https://gist.github.com/Katrinn05/9231143baa5c4525bac04720cc044827) z dwoma plikami
++ Sekretny [**gist**](https://gist.github.com/Katrinn05/6ecd6c6b56ef2a10dadff09b4242236b) z jednym plikiem
 ### Komentarz do gist innej osoby
-[Komentarz](link)
+[**Komentarz pod gist**](link)
