@@ -12,3 +12,10 @@
 # Drugi sekretny [https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f gist] z dwoma plikami.
 ===== Komentarz do gist innej osoby =====
 [https://gist.github.com/annamist/163c38b847efedb0b587e84025b60c07?permalink_comment_id=4764548#gistcomment-4764548 Komentarz]
+
+## Katsiaryna Naumovich
+### Stworzone przeze mnie gists
++ Publiczny [https://gist.github.com/Katrinn05/9231143baa5c4525bac04720cc044827 gist] z **dwoma** plikami
++ Sekretny [https://gist.github.com/Katrinn05/6ecd6c6b56ef2a10dadff09b4242236b gist]
+### Komentarz do gist innej osoby
+[link Komentarz]
