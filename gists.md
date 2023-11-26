@@ -22,7 +22,7 @@
 
 ## Joanna Wojnowska
 ### Stworzone przeze mnie gists
-- Gist Sekretny z jednym plikiem: [gist](https://gist.github.com/Irvinnee/df9144663006569ef92665b18e22363d)
 - Gist Publiczny z dwoma plikami: [gist](https://gist.github.com/Irvinnee/3cd5298bb8c7656dad2a8cefd8631bc5)
+- Gist Sekretny z jednym plikiem: [gist](https://gist.github.com/Irvinnee/df9144663006569ef92665b18e22363d)
 ### Komentarz do gist innej osoby
 [Komentarz](https://gist.github.com/Hohela/b5f39de214c41fd6db86095840352e2f?permalink_comment_id=4773336#gistcomment-4773336)
