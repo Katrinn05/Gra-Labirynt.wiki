@@ -20,6 +20,14 @@
 ### Komentarz do gist innej osoby
 [**Komentarz pod gist**](https://gist.github.com/Hohela/497065c9b94255aad69dde26ddbaafcf?permalink_comment_id=4773095#gistcomment-4773095)
 
+## Maciej Jamroży
+### Stworzone przeze mnie gists
++ Publiczny [**gist**](https://gist.github.com/MaciejJamrozy/ca3887cccb3cacdfac0c252f48b253ee) z dwoma plikami
++ Sekretny [**gist**](https://gist.github.com/MaciejJamrozy/60290191a3ef5d4a6ce8409c58212db0) z jednym plikiem
+### Komentarz do gist innej osoby
+[**Komentarz pod gist**](https://gist.github.com/Katrinn05/6ecd6c6b56ef2a10dadff09b4242236b?permalink_comment_id=4773579#gistcomment-4773579)
+
+
 ## Joanna Wojnowska
 ### Stworzone przeze mnie gists
 - Gist Publiczny z dwoma plikami: [gist](https://gist.github.com/Irvinnee/3cd5298bb8c7656dad2a8cefd8631bc5)
