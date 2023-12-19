@@ -1,5 +1,11 @@
 =Inspiracje=
-Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, natomiast jeszcze nie spotkaliśmy się z taką w której labirynt byłby zaciemniony. Dużą inspiracją była dla nas grafika gry sieciowej pt. ''[https://www.margonem.pl Margonem]''
+Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, choć niestety wiele przestało być dostępnych na skutek wycofania się Adobe z obsługi Flash Player. Natomiast jeszcze nigdy nie spotkaliśmy się z taką w której labirynt byłby zaciemniony. Dużą inspiracją była dla nas grafika gry sieciowej pt. ''[https://www.margonem.pl Margonem]''
 
 =Wykorzystane technologie=
-Wykorzystaliśmy przede wszystkim: python oraz PyGame
+Wykorzystane przez nas technologie to:
+* ''[https://firealpaca.com FireAlpaca]''
+** Oprogramowanie graficzne w wersji 2.11.14
+* ''[https://www.python.org python]''
+** Język programowania w wersji 3.12.1
+* ''[https://www.pygame.org/news PyGame]''
+** Biblioteka do programowania gier w języku python na licencji GNU LGPL
