@@ -1,5 +1,6 @@
 =Inspiracje=
-Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, choć niestety wiele przestało być dostępnych na skutek wycofania się Adobe z obsługi Flash Player. Dlatego wpadliśmy na pomysł żeby przywrócić do życia ducha starych platformówek, za pomocą dzisiejszych rozwiązań, więcej o tym możecie dowiedzieć się [[1. Przeznaczenie stworzonego przez nas programu|tutaj]]. Dużą inspiracją była dla nas grafika gry sieciowej pt. ''[https://www.margonem.pl Margonem]''
+Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, choć niestety wiele przestało być dostępnych na skutek wycofania się Adobe z obsługi Flash Player. Dlatego wpadliśmy na pomysł żeby przywrócić do życia ducha starych platformówek, za pomocą dzisiejszych rozwiązań, więcej o tym możecie dowiedzieć się [[1. Przeznaczenie stworzonego przez nas programu|tutaj]].
+Dużą inspiracją była dla nas grafika gry sieciowej pt. ''[https://www.margonem.pl Margonem]''
 
 =Wykorzystane technologie=
 Wykorzystane przez nas technologie to:
