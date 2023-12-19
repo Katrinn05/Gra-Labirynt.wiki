@@ -1,0 +1,5 @@
+= Inspiracje =
+Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, natomiast jeszcze nie spotkaliśmy się z taką w której labirynt byłby zaciemniony. Dużą inspiracją była dla nas grafika gry sieciowej pt. [https://www.margonem.pl Margonem]
+
+== Wykorzystane technologie ==
+wykorzystaliśmy przede wszystkim: python oraz PyGame
