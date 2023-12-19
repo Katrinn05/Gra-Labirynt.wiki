@@ -5,7 +5,7 @@ Na rynku jest dostępnych wiele gier polegających na przechodzeniu labiryntu, c
 Wykorzystane przez nas technologie to:
 * ''[https://firealpaca.com FireAlpaca]''
 ** Oprogramowanie graficzne w wersji 2.11.14
-* ''[https://www.python.org python]''
+* ''[https://www.python.org Python]''
 ** Język programowania w wersji 3.12.1
 * ''[https://www.pygame.org/news PyGame]''
-** Biblioteka do programowania gier w języku python na licencji GNU LGPL
+** Biblioteka do programowania gier w języku python, dostępna na licencji GNU LGPL
